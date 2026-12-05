@@ -1,99 +1,11 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "mensas": {
     "TU Hardenbergstraße": {
-      "status": "open",
-      "categories": {
-        "Vorspeise": [
-          "noodle Mediterranean salad with potatoes and € olives (7,8,10,32) 1,95 € | 2,15 € | 2,35"
-        ],
-        "Salat": [
-          "salad Small salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "€ salad Large salad bowl (13,27,29) € 1,95 € | 3 ,90 € | 4,50 €"
-        ],
-        "Dressing": [
-          "French dressing (28,29) dressing American dressing (29) Vinaigrette sauce (28,29)"
-        ],
-        "Suppe": [
-          "cream Corn and bell and gin- pepper soup (28) 0,75 € | 1,50 € | 1,75"
-        ],
-        "Aktion": [
-          "grat- Homemade pasta with paprika sauce and € green pepperoni (30) 0,75 € | 0,85 € | 0,90",
-          "€ Hard cheese € grated (6,21a,27) 2,95 € | 3, 25 € | 3,55 € Margherita pizza with basil (21a,30,36) 4,95",
-          "€ | 5,45 € | 5,95 € Tom Kha - Thai coconut soup with rice and soy stripes (28) 4,95",
-          "€ | 5,45 € | 5,95 €"
-        ],
-        "Essen": [
-          "duck Baked pollock fil- sauce let in rice breading Pump- kin and ginger sauce (24,28) € 3,25 € | 6,50 € | 7,50",
-          "€ with Two baked € potato pockets with cream cheese filling Curd cheese in dip with basil (30) spaetzle 2,15 € | 4,30 € | 4,95",
-          "€ € Herb curd cheese with linseed oil and slices of potatoes (30) Vanilla 1,75 € | 3,50 € | 4,05"
-        ],
-        "Beilage": [
-          "Bacon Carrots mix 0,85 € | 1,70 € | 1,95",
-          "€ € Leaf spinach in cabbage soy cream (28) 0,85 € | 1,70 € | 1,95",
-          "€ € Potatoes 0,85 € | 1,70 € | 1,95",
-          "€ € Rice potato 0,75 € | 1,50 € | 1,75",
-          "€ Sauce & dip € 0,30 € | 0,60 € | 0,70",
-          "€ rice € & dip €"
-        ],
-        "Dessert": [
-          "with Raspberry co- conut curd (26c) € 0,75 € | 1,50 € | 1,75",
-          "€ and cin- Vegan yoghurt with wild berries (7,30) (21d,26a,30) € 0,75 € | 1,50 € | 1,75",
-          "€ yogurt Pear and oat yogurt (30) € 0,75 € | 1,50 € | 1,75",
-          "€ fruit jelly Chocolate € pudding (21d) 0,75 € | 1,50 € | 1,75",
-          "€ sauce Red fruit jelly € (28) 0,75 € | 1,50 € | 1,75",
-          "€ Vanilla sauce € 0,75 € | 1,50 € | 1,75",
-          "€ salad Fruit salad € 1,50 € | 1,65 € | 1,80"
-        ]
-      }
+      "status": "weekend_no_menu"
     },
     "HU Süd": {
-      "status": "open",
-      "categories": {
-        "Vorspeise": [
-          "salad greek salad with feta cheese (8,10,30) (8,10,30) € 1,95 € | 2,15 € | 2,35",
-          "€ cheese Curd cheese oil with herb and linseed oil (30) € 1,95 € | 2,15 € | 2,35"
-        ],
-        "Salat": [
-          "plate Salad plate soy special with marinated soy sesame strips and roasted sesame seeds (27,28,31) € 3,95 € | 4,35 € | 4,75",
-          "€ salad Small salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "€ salad Large salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
-        ],
-        "Dressing": [
-          "3 - French dressing (28,29) 2 - American dressing (28,29) 1 - herb dressing (28)"
-        ],
-        "Aktion": [
-          "fries Cheese spaet- € zle with onion melt (21a,30) 4,95 € | 5,45 € | 5,95",
-          "€ Penne with € paprika sauce and green pepperoni (6, 21a, 27) with len- 2,95 € | 3,25 € | 3,55",
-          "€ Parsley Margherita € pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
-        ],
-        "Essen": [
-          "ragout 3 vegetable and balls with chickpea and co- conut sauce (30) € 2,15 € | 4,30 € | 4,95",
-          "€ cutlet Two baked with potato pockets with cream cheese filling Curd cheese 15 € dip with basil (21a) 2,15 € | 4,30 € | 4,95",
-          "€ Made Lingon- Yellow lentil curry with vegetables and € coconut milk (7,27) 1,75 € | 3,50 € | 4,05",
-          "€ Wild Four egg pan- (7,21a, cakes with apple sauce € (21a,23,30) 1,75 € | 3,50 € | 4,05",
-          "€ rice su- (30) € Creamy cinna- Plum sauce €"
-        ],
-        "Beilage": [
-          "Carrots mix (21d,29) € 0,85 € | 1,70 € | 1,95",
-          "€ cabbage Leaf spinach in soy cream (28) € 0,85 € | 1,70 € | 1,95",
-          "€ Potatoes € 0,85 € | 1,70 € | 1,95",
-          "€ potato Homemade potato salad vinegar / oil € (13,29) 0,95 € | 1,90 € | 2,20",
-          "€ & dip Rice € 0,75 € | 1,50 € | 1,75",
-          "€ Sauce & dip 0,30 € | 0,60 € | 0,70"
-        ],
-        "Dessert": [
-          "fruit pie with crumble (21a,28) € 0,90 € | 1,00 € | 1,10",
-          "€ pound Brownie vegan (21a,28) (21a) 1,25 € | 1,40 € | 1,50",
-          "€ € Chocolate pound with cake with banana (21a,26b,28) 1,10 € | 1,20 € | 1,30",
-          "€ € Homemade Hazelnut cheese cake (21a) 1,25 € | 1,40 € | 1,50",
-          "€ € Vegan Hazelnut vegan Brownie (23,30) € 1,80 € | 2,00 € | 2,15",
-          "€ with Raspberry co- seed conut curd (7,30) 0,75 € | 1,50 € | 1,75",
-          "€ € Pear and oat yo- with gurt (30) 0,75 € | 1,50 € | 1,75",
-          "€ (26b,30) € Vegan yoghurt with with wild berries (21d,26a,30) 0,75 € | 1,50 € | 1,75",
-          "€ (30) € curd with € cinna- €"
-        ]
-      }
+      "status": "weekend_no_menu"
     }
   }
 }
