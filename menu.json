@@ -1,51 +1,53 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "mensas": {
     "TU Hardenbergstraße": {
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "Bulgur with mint (21a) 1,95 € | 2,15 € | 2,35"
+          "salad Asian salad (6,21a,28) € 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "Large bowl (13,27,29) 0,75 € | 1,50 € | 1,75",
-          "Small bowl (13,27,29) 1,95 € | 3,90 € | 4,50"
+          "bowl Small bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
+          "Salad Large To- bowl (13,27,29) 1,95 € | 3,90 € | 4,50",
+          "(13,27,29) € salad €"
         ],
         "Dressing": [
-          "Vinaigrette sauce (29) French dressing (28,29) American dressing (28,29)"
+          "French dressing (28,29) Vinaigrette sauce (29) American dressing (28,29)"
         ],
         "Suppe": [
-          "Tomato soup with basil 0,75 € | 1,50 € | 1,75"
+          "cream Pumpkin and soupe (27,28) € 0,75 € | 1,50 € | 1,75"
         ],
-        "Preislegende:": [],
         "Aktion": [
-          "Pasta tomato sauce, sun-dried matoes, olives and 0,75 € | 0,85 € | 0,90",
-          "vegan (6,7,8,10,21a,27,32) 2,95 € | 3,25 € | 3,55",
-          "Margherita pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
+          "with Homemade to- toes pasta with broccoli basil sauce (30) 0,75 € | 0,85 € | 0,90",
+          "€ Hard cheese melt (8) (21a,26a,28) 2,95 € | 3,25 € | 3,55",
+          "€ Pizza with salami and chillies 21a,30,35,36) 4,95 € | 5,45 € | 5,95"
         ],
         "Essen": [
-          "5 vegetable rice balls Soy sauce Chinese vegetables 21a,21d,26a,26b,27,36,29) 2,45 € | 4,90 € | 5,65",
-          "Broccoli patty with curry 28,31) 1,5 5 € | 3,10 € | 3,55 Rice and green with zucchini, bell and turmeric (21e,29) 1,75",
-          "€ | 3,50 € | 4,05 soy with sugar, cinnamon berry sauce (28) 1,10",
-          "€ | 2,20 € | 2,55 1/2 rice with sugar, cinnamon Strawberry sauce 1,75",
-          "€ | 3,50 € | 4,05"
+          "nut Bell pepper dip stuffed with mediterranean (8, vegetables tomato € (2,14,21a,23,27,30,36,29) 3,45 € | 6,90 € | 7,95",
+          "with Beef burger with mustard (6,27, and marjoram (21a,27,29) € 2,45 € | 4,90 € | 5,65",
+          "core Lentil peppers, with potatoes and etables (27,29) € 1,75 € | 3,50 € | 4,05",
+          "milk rice 1/2 Straw- molina pudding cherry sauce (21a,30) € 1,10 € | 2,20 € | 2,55",
+          "soy milk Vanilla na pudding with cherry sauce (28) (21a,30) € 1,75 € | 3,50 € | 4,05"
         ],
         "Beilage": [
-          "Broccoli 0,85 € | 1,70 € | 1,95",
-          "Corn herbs 0,85 € | 1,70 € | 1,95",
-          "Potatoes 0,85 € | 1,70 € | 1,95",
-          "Potatoes rosemary 0,95 € | 1,90 € | 2,20",
-          "Rice pepper 0,75 € | 1,50 € | 1,75",
-          "Sauce 0,30 € | 0,60 € | 0,70"
+          "Turnip € bage with sesame 0,85 € | 1,70 € | 1,95",
+          "with Brussels € sprouts 0,85 € | 1,70 € | 1,95",
+          "€ Potatoes 0,85 € | 1,70 € | 1,95",
+          "with Mashed € potatoes (28) 0,95 € | 1,90 € | 2,20",
+          "with bell Rice € 0,75 € | 1,50 € | 1,75",
+          "& dip Sauce € 0,30 € | 0,60 € | 0,70",
+          "Mustard 0,15 € | 0,20 € | 0,25"
         ],
         "Dessert": [
-          "Curd with roasted nuts 0,75 € | 1,50 € | 1,75",
-          "Banana conut yogurt (30) 0,75 € | 1,50 € | 1,75",
-          "Vegan with apple and cinnamon (26a,26b,26c,30) 0,75 € | 1,50 € | 1,75",
-          "Chocolate pudding (28) 0,75 € | 1,50 € | 1,75",
-          "Red 0,75 € | 1,50 € | 1,75",
-          "Vanilla 0,75 € | 1,50 € | 1,75",
-          "Fruit 1,50 € | 1,65 € | 1,80"
+          "co- Pineapple (21e,30) 0,75 € | 1,50 € | 1,75",
+          "€ Vegan cheese with bananas (30) (7) 0,75 € | 1,50 € | 1,75",
+          "€ Cherry yoghurt (28) 0,75 € | 1,50 € | 1,75",
+          "€ Vanilla 0,75 € | 1,50 € | 1,75",
+          "Red € 0,75 € | 1,50 € | 1,75",
+          "fruit jelly Chocolate pudding (28) € 0,75 € | 1,50 € | 1,75",
+          "sauce Fruit € 1,50 € | 1,65 € | 1,80",
+          "salad €"
         ]
       }
     },
@@ -53,49 +55,52 @@
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "greek with feta cheese 1,95 € | 2,15 € | 2,35",
-          "Curd with herb and linseed (30) 1,95 € | 2,15 € | 2,35"
+          "salad greek with feta cheese (8,10,30) € 1,95 € | 2,15 € | 2,35",
+          "cheese Curd oil with herb and linseed (30) € 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "Salad special with marinated strips and roasted seeds (27,28,31) 3,95 € | 4,35 € | 4,75",
-          "Large salad (13,21a,27,29) 0,75 € | 1,50 € | 1,75",
-          "Small salad (13,21a,27,29) 1,95 € | 3,90 € | 4,50"
+          "plate Salad soy special with marinated sesame strips and roasted seeds (27,28,31) € 3,95 € | 4,35 € | 4,75",
+          "bowl Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
+          "bowl Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
         ],
         "Dressing": [
-          "2 - American dressing (28,29) 1 - herb dressing (28,29) 3 - French dressing (28)"
+          "3 - French dressing (28,29) 2 - American dressing (28,29) 1 - herb dressing (28)"
         ],
-        "Preislegende:": [],
         "Aktion": [
-          "Cheese spaetzle onion melt (21a,30) 4,95 € | 5,45 € | 5,95",
-          "Garlic mayonnaise Tomato ketchup (7,29) 0,15 € | 0,20 € | 0,25",
-          "French 1,45 € | 1,60 € | 1,75",
-          "Penne tomato sauce, sun-dried matoes, olives and (6,7,8,10,21a,27,32) 2,95 € | 3,25 € | 3,55",
-          "Margherita pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
+          "fries French (7,29) € 0,15 € | 0,20 € | 0,25",
+          "Garlic mayonnaise Tomato (21a,30) € ketchup 1,45 € | 1,60 € | 1,75",
+          "spaet- Penne € mushroom sauce, tofu and parsley with 2,95 € | 3,25 € | 3,55",
+          "to- basil Margherita pizza with basil (21a,30,36) € 4,95 € | 5,45 € | 5,95"
         ],
         "Essen": [
-          "5 vegetable rice balls Soy sauce Chinese vegetables 21a,21d,26a,26b,27,36,29) 2,45 € | 4,90 € | 5,65",
-          "Two potato pockets with cheese filling Curd dip with basil (6,27,28,31) 1,55 € | 3,10 € | 3,55",
-          "Broccoli nut with curry dip (30) 2,15 € | 4,30 € | 4,95",
-          "Feijoada - bean with smoked tofu, mince and rice (,27,28) 1,75 € | 3,50 € | 4,05",
-          "soy with sugar, cinnamon sauce (28) 1,75 € | 3,50 € | 4,05",
-          "1/2 rice with sugar, cinnamon Plum sauce (28) 1,10 € | 2,20 € | 2,55"
+          "nut Bell pepper dip with mediterranean (8, bles tomato sauce € 28,31) 1,55 € | 3,10 € | 3,55",
+          "with 4 kale hemp Soy sauce with Chinese (6,27, etables (6,8,21a,21d,26a, € 26b,27,28,31 ,3 6) 2,15 € | 4 ,3 0 € | 4,95 stew soy Broccoli patty Soy sauce € nese vegetables 2,45",
+          "€ | 4,90 € | 5,65 milk rice Plum 5 vegetable balls Soy sauce with € nese vegetables 2,45",
+          "€ | 4,90 € | 5,65 soy milk Potato Soup with Coconut, € and Lemongrass 1,75",
+          "€ | 3,50 € | 4,05 Four cakes with apple (21a,23,30) 1,75",
+          "€ | 3,50 € | 4,05"
         ],
         "Beilage": [
-          "Corn herbs 0,85 € | 1,70 € | 1,95",
-          "Leaf soy cream (28) 0,85 € | 1,70 € | 1,95",
-          "Potatoes 0,85 € | 1,70 € | 1,95",
-          "Potatoes rosemary 0,95 € | 1,90 € | 2,20",
-          "Rice 0,75 € | 1,50 € | 1,75",
+          "with Turnip bage with sesame € 0,85 € | 1,70 € | 1,95",
+          "spinach in Stewed bage € 0,85 € | 1,70 € | 1,95",
+          "Potatoes € 0,85 € | 1,70 € | 1,95",
+          "with Homemade potatoes € 0,95 € | 1,90 € | 2,20",
+          "Potatoes € rosemary (30) 0,95 € | 1,90 € | 2,20",
+          "& dip € Rice 0,75 € | 1,50 € | 1,75",
           "Sauce 0,30 € | 0,60 € | 0,70"
         ],
         "Dessert": [
-          "fruit crumble (21a,28) 0,90 € | 1,00 € | 1,10",
-          "Vegan nut Brownie (21a,28) 1,25 € | 1,40 € | 1,50",
-          "Brownie (21a) 1,25 € | 1,40 € | 1,50",
-          "Chocolate pound cake with (21a,26a,26b,28) 1,10 € | 1,20 € | 1,30",
-          "1 - Banana conut yogurt (7) 0,75 € | 1,50 € | 1,75",
-          "2 - Curd cheese with roasted (30) 0,75 € | 1,50 € | 1,75",
-          "3 - Vegan yoghurt with apple namon (26a,26b,26c,30) 0,75 € | 1,50 € | 1,75"
+          "vegan Brownie (21a,28) € 0,90 € | 1,00 € | 1,10",
+          "with Homemade cheese cake (21a) € 1,25 € | 1,40 € | 1,50",
+          "Hazelnut fruit pie crumble (21a,28) € 1,25 € | 1,40 € | 1,50",
+          "pound Vegan Brownie (21a,28) (21a,26a,26b,28) € 1,10 € | 1,20 € | 1,30",
+          "cheese Chocolate cake with banana (7) € 1,80 € | 2,00 € | 2,15",
+          "co- 6 - Vegan yoghurt with apple € mon (28) 0,75 € | 1,50 € | 1,75",
+          "and cinna- 4 - Peach coconut gurt (26a, 26b, 26c, 30) € 0,75 € | 1,50 € | 1,75",
+          "2 - Pineapple 0,75 € | 1,50 € | 1,75",
+          "5 - Curd with roasted nuts 0,75 € | 1,50 € | 1,75",
+          "1 - Cherry yogurt spelt (7) 0,75 € | 1,50 € | 1,75",
+          "3 - Vegan with bananas (21e,30) 0,75 € | 1,50 € | 1,75"
         ]
       }
     }
