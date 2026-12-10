@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "mensas": {
     "TU Hardenbergstraße": {
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "noodle Hummus sesame seeds, tomatoes, € cucumber, olive lemon (31) 1,95 € | 2,15 € | 2,35"
+          "with Glass salad with mint (6,8,21a,28) oil and 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "salad Small bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "salad Large bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
+          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
+          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
         ],
         "Dressing": [
-          "Vinaigrette sauce (28,29) French dressing (28,29) American dressing (29)"
+          "Vinaigrette sauce (29) American dressing (28,29) French dressing (28,29)"
         ],
         "Suppe": [
-          "ginger Turnip bage soup (28) € 0,75 € | 1,50 € | 1,75"
+          "cab- Carrot and soup (7,32,29) € 0,75 € | 1,50 € | 1,75"
         ],
         "Aktion": [
-          "grated Hard grated (21a,28) € 2,95 € | 3,25 € | 3,55",
-          "toma- Homemade with paprika sauce, and tomatoes (30) € 0,75 € | 0,85 € | 0,90",
-          "Pizza mushrooms and (6,7,8, (21a,30,36) € 5,95 € | 6,55 € | 7,15",
-          "(6,7,8, €"
+          "with Pasta with and to- abolognese (30) 0,75 € | 0,85 € | 0,90",
+          "€ Hard grat- grated (21a,27,28) 2,95 € | 3,25 € | 3,55",
+          "€ Pizza with poultry with salami and chillies red onions 21a,30,35,36) 4,95 € | 5,45 € | 5,95"
         ],
         "Essen": [
-          "pork Fruit sauce soy cubes, turmeric, ginger (21a,36,29) 2,15 € | 4,30 € | 4,95",
-          "€ Minced pepper wheat protein stuffed tomato Spicy-Chili-Dip sauce (27,28,29) 1,55 € | 3,10 € | 3,55",
-          "€ Noodle gratin stew tomato and cheese root veg- 23,30) 1,75 € | 3,50 € | 4,05",
-          "€ Herb Vanilla se- cheese with linseed with sour potatoes (30) 1,75 € | 3,50 € | 4,05",
-          "€ Four egg semoli- with apple sauce sour 1,75 € | 3,50 € | 4,05"
+          "roll of Marinated with neck with rosemary (2,27) 2,15 € | 4,30 € | 4,95",
+          "€ Tow curry with bagel Coconut and and sauce (21a,36,29) 1,75 € | 3,50 € | 4,05",
+          "€ Potato Curry with with Coconut, Ginger, Lemongrass (21a, (27,28,29) 1,75 € | 3,50 € | 4,05",
+          "€ 1/2 curd rice pudding with oil and mon, sugar and berries (30) € 1,75 € | 3,50 € | 4,05",
+          "pancakes Creamy pudding with cinnamon, (21a,23,30) € gar and wild berries 1,10 € | 2,20 € | 2,55"
         ],
         "Beilage": [
-          "cab- Romanesco 0,85 € | 1,70 € | 1,95",
-          "(31) € Carrots ples (7) 0,85 € | 1,70 € | 1,95",
-          "€ Potatoes 0,85 € | 1,70 € | 1,95",
-          "€ Mashed potatoes 0,95 € | 1,90 € | 2,20",
-          "€ Rice pumpkin seeds € 0,75 € | 1,50 € | 1,75",
+          "Green € and onions 0,85 € | 1,70 € | 1,95",
+          "and ap- Red € with apples (7) 0,85 € | 1,70 € | 1,95",
+          "€ Parsley potatoes sweet 0,85 € | 1,70 € | 1,95",
+          "€ Baked potatoes 0,95 € | 1,90 € | 2,20",
+          "with Brown € 0,75 € | 1,50 € | 1,75",
           "& dip Sauce € 0,30 € | 0,60 € | 0,70",
-          "(29) €"
+          "Mayonnaise (29) 0,15 € | 0,20 € | 0,25",
+          "Tomato ketchup (7,29) 0,15 € | 0,20 € | 0,25"
         ],
         "Dessert": [
-          "Cherry yogurt (21e,30) € 0,75 € | 1,50 € | 1,75",
-          "yogurt Vegan with berries and € seeds 0,75 € | 1,50 € | 1,75",
-          "curd Stracciatella € (21e,30) 0,75 € | 1,50 € | 1,75",
-          "fruit jelly Peach € green seed curd 0,75 € | 1,50 € | 1,75",
-          "Red € 0,75 € | 1,50 € | 1,75",
-          "sauce Chocolate € pudding salad 0,75 € | 1,50 € | 1,75",
-          "€ Vanilla (28) 0,75 € | 1,50 € | 1,75",
-          "Fruit 1,50 € | 1,65 € | 1,80"
+          "Vegan (21e,30) € with berries (30) 0,75 € | 1,50 € | 1,75",
+          "and Blueberry € (21e,30) 0,75 € | 1,50 € | 1,75",
+          "yo- Peach green seed curd € 0,75 € | 1,50 € | 1,75",
+          "with Chocolate pudding 0,75 € | 1,50 € | 1,75",
+          "€ Red sauce € (28) 0,75 € | 1,50 € | 1,75",
+          "Vanilla 0,75 € | 1,50 € | 1,75",
+          "€ Fruit fruit jelly 1,50 € | 1,65 € | 1,80",
+          "€ salad €"
         ]
       }
     },
@@ -60,45 +60,46 @@
         ],
         "Salat": [
           "plate Salad soy special with marinated sesame strips and roasted seeds (27,28,31) € 3,95 € | 4,35 € | 4,75",
-          "bowl Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "bowl Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
+          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
+          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
         ],
         "Dressing": [
-          "1 - herb dressing (28) 3 - French dressing (28,29) 2 - American dressing (28,29)"
+          "3 - French dressing (28,29) 1 - herb dressing (28,29) 2 - American dressing (28)"
         ],
         "Aktion": [
-          "fries French (7,29) € 0,15 € | 0,20 € | 0,25",
-          "Garlic mayonnaise Tomato ketchup € 1,45 € | 1,60 € | 1,75",
-          "Penne with per sauce, sun-dried € toes, olives and 10,21a,27,28,32) 2,95 € | 3,25 € | 3,55",
-          "Margherita pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
+          "paprika Garlic tomatoes mayonnaise Tomato ketchup € 1,45 € | 1,60 € | 1,75",
+          "French (7,29) 0,15 € | 0,20 € | 0,25",
+          "Pasta tomato sauce, baked gette and sage (21a,27) 2,95 € | 3,25 € | 3,55",
+          "Margherita with basil (21a,27,30,36) 4,95 € | 5,45 € | 5,95"
         ],
         "Essen": [
-          "pepper Minced roll protein stuffed with sauce tomato Spicy-Chili-Dip (21a,27,36,29) € 2,15 € | 4,30 € | 4,95",
-          "balls Soy veg- with Sweet-and-Sour bage and Bell Peppers € 1,55 € | 3,10 € | 3,55",
-          "Curry Ginger, 4 kale hemp Spicy-Chili-Dip (27,28,29) (27) € 2,15 € | 4,30 € | 4,95",
-          "Korean lentil with vegetables 31,29) 1,75 € | 3,50 € | 4,05",
-          "Yeast pling filled with poppy seed sugar Vanilla sauce (21a,28,36,37) 1,75 € | 3,50 € | 4,05"
+          "of wheat Minced wheat protein stuffed tomato with gravy 28,29) € 1,95 € | 3,90 € | 4,50",
+          "curry Tow bagel with curry (7,27,28, (21a,36,29) € 1,75 € | 3,50 € | 4,05",
+          "Wheat protein ball with gravy (21a,27,28, 36,29) 2,15 € | 4,30 € | 4,95",
+          "Korean lentil with vegetables 1,75 € | 3,50 € | 4,05",
+          "White Bean with Turnips, Potatoes, Rosemary (7,27,28,31,29) 1,75 € | 3,50 € | 4,05",
+          "Vanilla na pudding with ries and sugar and mon (21a,30) 1,75 € | 3,50 € | 4,05",
+          "1/2 molina pudding berries and sugar namon (21a,30) 1,10 € | 2,20 € | 2,55"
         ],
         "Beilage": [
-          "cab- Romanesco 0,85 € | 1,70 € | 1,95",
-          "(31) € Carrot cab- 0,85 € | 1,70 € | 1,95",
-          "Potatoes € 0,85 € | 1,70 € | 1,95",
-          "Spaetzle € 0,95 € | 1,90 € | 2,20",
-          "Basmati € 0,75 € | 1,50 € | 1,75",
-          "& dip Sauce € 0,30 € | 0,60 € | 0,70"
+          "Green € and onions 0,85 € | 1,70 € | 1,95",
+          "€ Red with apples (7) 0,85 € | 1,70 € | 1,95",
+          "€ Parsley (21a) potatoes € 0,85 € | 1,70 € | 1,95",
+          "rice Two € dumplings & dip 0,95 € | 1,90 € | 2,20",
+          "€ Brown 0,75 € | 1,50 € | 1,75",
+          "Sauce 0,30 € | 0,60 € | 0,70"
         ],
         "Dessert": [
-          "Chocolate cake with banana € 1,25 € | 1,40 € | 1,50",
-          "Hazelnut Homemade cheese cake (21a,28) € 0,90 € | 1,00 € | 1,10",
-          "with Vegan Brownie (23,30) € 1,80 € | 2,00 € | 2,15",
-          "pound Brownie (21a,26a,26b,28) (21a,28) 1,10 € | 1,20 € | 1,30",
-          "€ fruit pie vegan crumble (21a) € 1,25 € | 1,40 € | 1,50",
-          "curd 5 - Pineapple (30) € (21e,30) 0,75 € | 1,50 € | 1,75",
-          "co- 2 - Peach green seed curd € (28,30) 0,75 € | 1,50 € | 1,75",
-          "yogurt 1 - Stracciatella yogurt € (21e,30) 0,75 € | 1,50 € | 1,75",
-          "with 4 - Cherry with spelt € 0,75 € | 1,50 € | 1,75",
-          "3 - Vegan yogurt and cinna- blackberries and sunflower seeds € (30) 0,75 € | 1,50 € | 1,75",
-          "with €"
+          "fruit pie crumble (21a,28) € 0,90 € | 1,00 € | 1,10",
+          "pound Chocolate cake with banana (21a,28) € 1,25 € | 1,40 € | 1,50",
+          "vegan Vegan Brownie (21a,28) € 1,25 € | 1,40 € | 1,50",
+          "with Brownie (21a,26a,26b,28) € 1,10 € | 1,20 € | 1,30",
+          "Hazelnut Homemade cheese cake (23,30) € 1,80 € | 2,00 € | 2,15",
+          "green 1 - Blueberry (21e,30) 0,75 € | 1,50 € | 1,75",
+          "€ 3 - Vegan with strawberries 0,75 € | 1,50 € | 1,75",
+          "€ 4 - Peach and yogurt seed curd 0,75 € | 1,50 € | 1,75",
+          "€ 2 - Rhubarb yogurt with almonds and sunflow- 0,75 € | 1,50 € | 1,75",
+          "€ 5 - Vegan with blackberries curd er seeds (30) € 0,75 € | 1,50 € | 1,75"
         ]
       }
     }
