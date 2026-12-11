@@ -1,53 +1,56 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "mensas": {
     "TU Hardenbergstraße": {
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "with Glass salad with mint (6,8,21a,28) oil and 1,95 € | 2,15 € | 2,35"
+          "noodle Mediterranean salad with potatoes and € olives (7,8,10,32) 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
+          "salad Large salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
+          "€ salad Small salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
         ],
         "Dressing": [
-          "Vinaigrette sauce (29) American dressing (28,29) French dressing (28,29)"
+          "Vinaigrette sauce (28,29) French dressing (29) American dressing (28,29)"
         ],
         "Suppe": [
-          "cab- Carrot and soup (7,32,29) € 0,75 € | 1,50 € | 1,75"
+          "coconut Tomato soup with coconut milk and ginger € (27,31) 0,75 € | 1,50 € | 1,75"
         ],
         "Aktion": [
-          "with Pasta with and to- abolognese (30) 0,75 € | 0,85 € | 0,90",
-          "€ Hard grat- grated (21a,27,28) 2,95 € | 3,25 € | 3,55",
-          "€ Pizza with poultry with salami and chillies red onions 21a,30,35,36) 4,95 € | 5,45 € | 5,95"
+          "with soy- Pasta with wild mushroom sauce and herb € (30) 0,75 € | 0,85 € | 0,90",
+          "€ grat- Hard cheese grated € (7,21a,28) 2,95 € | 3,25 € | 3,55",
+          "€ Margherita (6,7,8, pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
         ],
         "Essen": [
-          "roll of Marinated with neck with rosemary (2,27) 2,15 € | 4,30 € | 4,95",
-          "€ Tow curry with bagel Coconut and and sauce (21a,36,29) 1,75 € | 3,50 € | 4,05",
-          "€ Potato Curry with with Coconut, Ginger, Lemongrass (21a, (27,28,29) 1,75 € | 3,50 € | 4,05",
-          "€ 1/2 curd rice pudding with oil and mon, sugar and berries (30) € 1,75 € | 3,50 € | 4,05",
-          "pancakes Creamy pudding with cinnamon, (21a,23,30) € gar and wild berries 1,10 € | 2,20 € | 2,55"
+          "pork Two baked sauce potato pockets with cream cheese filling tomato sauce € (27,30) 2,1 5 € | 4,30 € | 4,95 € falafel mango Steamed coalfish Tomato-Herbs with € lemon-olive sauce (7,8,10,28) 3,25",
+          "€ | 6,50 € | 7,50 € Soup and Baked pollock fil- let in rice breading with € lemon-olive sauce (7,8,10, 2 4 , 2 8 , 30 ) rice 3 ,4 5 € | 6 ,90 € | 7,95",
+          "€ su- Red lentil curry (30) € (27,28) 1,75 € | 3,50 € | 4,05",
+          "€ Creamy cinna- wild €"
         ],
         "Beilage": [
-          "Green € and onions 0,85 € | 1,70 € | 1,95",
-          "and ap- Red € with apples (7) 0,85 € | 1,70 € | 1,95",
-          "€ Parsley potatoes sweet 0,85 € | 1,70 € | 1,95",
-          "€ Baked potatoes 0,95 € | 1,90 € | 2,20",
-          "with Brown € 0,75 € | 1,50 € | 1,75",
-          "& dip Sauce € 0,30 € | 0,60 € | 0,70",
-          "Mayonnaise (29) 0,15 € | 0,20 € | 0,25",
-          "Tomato ketchup (7,29) 0,15 € | 0,20 € | 0,25"
+          "beans Green beans and onions € 0,85 € | 1,70 € | 1,95",
+          "€ cabbage Leaf spinach in soy cream (28) € 0,85 € | 1,70 € | 1,95",
+          "€ Red cabbage with ap- ples (7) € 0,85 € | 1,70 € | 1,95",
+          "€ Potatoes € 0,85 € | 1,70 € | 1,95",
+          "€ rice Homemade € potato salad with mayonnaise (7,13,29) & dip 0,95 € | 1,90 € | 2,20",
+          "€ € Wild rice 0,75 € | 1,50 € | 1,75",
+          "€ € Sauce & dip 0,30 € | 0,60 € | 0,70"
         ],
         "Dessert": [
-          "Vegan (21e,30) € with berries (30) 0,75 € | 1,50 € | 1,75",
-          "and Blueberry € (21e,30) 0,75 € | 1,50 € | 1,75",
-          "yo- Peach green seed curd € 0,75 € | 1,50 € | 1,75",
-          "with Chocolate pudding 0,75 € | 1,50 € | 1,75",
-          "€ Red sauce € (28) 0,75 € | 1,50 € | 1,75",
-          "Vanilla 0,75 € | 1,50 € | 1,75",
-          "€ Fruit fruit jelly 1,50 € | 1,65 € | 1,80",
-          "€ salad €"
+          "Rhubarb ans Alond Quark (26a) € 0,75 € | 1,50 € | 1,75",
+          "€ with Vegan yogurt with blueberries and almonds € (26a,30) 0,75 € | 1,50 € | 1,75",
+          "€ and Chocolate pudding € 0,75 € | 1,50 € | 1,75",
+          "€ fruit jelly Red fruit jelly € (28) sauce 0,75 € | 1,50 € | 1,75",
+          "€ Vanilla sauce € 0,75 € | 1,50 € | 1,75",
+          "€ Fruit salad 1,50 € | 1,65 € | 1,80",
+          "€ € salad €"
+        ],
+        "Back-": [
+          "Wildberry cake (21a)"
+        ],
+        "waren/Kuchen": [
+          "1,25 € | 1,40 € | 1,50"
         ]
       }
     },
@@ -55,51 +58,49 @@
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "salad greek with feta cheese (8,10,30) € 1,95 € | 2,15 € | 2,35",
-          "cheese Curd oil with herb and linseed (30) € 1,95 € | 2,15 € | 2,35"
+          "salad greek salad with feta cheese (8,10,30) (8,10,30) € 1,95 € | 2,15 € | 2,35",
+          "€ cheese Curd cheese with oil herb and linseed oil (30) 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "plate Salad soy special with marinated sesame strips and roasted seeds (27,28,31) € 3,95 € | 4,35 € | 4,75",
-          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
+          "plate Salad plate soy special with marinated soy sesame strips and roasted sesame seeds (27,28,31) € 3,95 € | 4,35 € | 4,75",
+          "€ salad Large salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
+          "€ salad Small salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
         ],
         "Dressing": [
           "3 - French dressing (28,29) 1 - herb dressing (28,29) 2 - American dressing (28)"
         ],
         "Aktion": [
-          "paprika Garlic tomatoes mayonnaise Tomato ketchup € 1,45 € | 1,60 € | 1,75",
-          "French (7,29) 0,15 € | 0,20 € | 0,25",
-          "Pasta tomato sauce, baked gette and sage (21a,27) 2,95 € | 3,25 € | 3,55",
-          "Margherita with basil (21a,27,30,36) 4,95 € | 5,45 € | 5,95"
+          "Penne with cereal bolognese and basil (21a,21b,21e,27,28) 2,95 € | 3,25 € | 3,55",
+          "€ Margherita pizza with basil (21a,27,30,36) 4,95 € | 5,45 € | 5,95"
         ],
         "Essen": [
-          "of wheat Minced wheat protein stuffed tomato with gravy 28,29) € 1,95 € | 3,90 € | 4,50",
-          "curry Tow bagel with curry (7,27,28, (21a,36,29) € 1,75 € | 3,50 € | 4,05",
-          "Wheat protein ball with gravy (21a,27,28, 36,29) 2,15 € | 4,30 € | 4,95",
-          "Korean lentil with vegetables 1,75 € | 3,50 € | 4,05",
-          "White Bean with Turnips, Potatoes, Rosemary (7,27,28,31,29) 1,75 € | 3,50 € | 4,05",
-          "Vanilla na pudding with ries and sugar and mon (21a,30) 1,75 € | 3,50 € | 4,05",
-          "1/2 molina pudding berries and sugar namon (21a,30) 1,10 € | 2,20 € | 2,55"
+          "falafel Four egg pancakes dip with strawberry sauce (21a,27,28,36) € 1,75 € | 3,50 € | 4,05",
+          "€ protein Four egg pancakes with vanilla sauce (21a,27, 28,29) € 1,95 € | 3,90 € | 4,50",
+          "€ Stew Brew Bites in and Tomato-Bell Pepper Sauce (21a,27,28,36) 1,75 € | 3,50 € | 4,05",
+          "€ € Tow falafel bagel with gravy (21c,27) 2,15 € | 4,30 € | 4,95",
+          "€ Cauliflower and Curry Stew with Toma- toes and beans 1,75 € | 3,50 € | 4,05",
+          "€ Four egg pancakes with apple sauce (21a,23, 28,30) 1,75 € | 3,50 € | 4,05"
         ],
         "Beilage": [
-          "Green € and onions 0,85 € | 1,70 € | 1,95",
-          "€ Red with apples (7) 0,85 € | 1,70 € | 1,95",
-          "€ Parsley (21a) potatoes € 0,85 € | 1,70 € | 1,95",
-          "rice Two € dumplings & dip 0,95 € | 1,90 € | 2,20",
-          "€ Brown 0,75 € | 1,50 € | 1,75",
-          "Sauce 0,30 € | 0,60 € | 0,70"
+          "beans Mashed sweet potatoes € 0,85 € | 1,70 € | 1,95",
+          "€ Wild rice 0,85 € | 1,70 € | 1,95",
+          "€ € Baked celery rice medallion on € carrot-ginger-sauce 0,85 € | 1,70 € | 1,95",
+          "€ & dip € Wheat protein meatball with gravy 0,95 € | 1,90 € | 2,20",
+          "€ Potatoes 0,75 € | 1,50 € | 1,75",
+          "€ Vegetables mix 0,30 € | 0,60 € | 0,70"
         ],
         "Dessert": [
-          "fruit pie crumble (21a,28) € 0,90 € | 1,00 € | 1,10",
-          "pound Chocolate cake with banana (21a,28) € 1,25 € | 1,40 € | 1,50",
-          "vegan Vegan Brownie (21a,28) € 1,25 € | 1,40 € | 1,50",
-          "with Brownie (21a,26a,26b,28) € 1,10 € | 1,20 € | 1,30",
-          "Hazelnut Homemade cheese cake (23,30) € 1,80 € | 2,00 € | 2,15",
-          "green 1 - Blueberry (21e,30) 0,75 € | 1,50 € | 1,75",
-          "€ 3 - Vegan with strawberries 0,75 € | 1,50 € | 1,75",
-          "€ 4 - Peach and yogurt seed curd 0,75 € | 1,50 € | 1,75",
-          "€ 2 - Rhubarb yogurt with almonds and sunflow- 0,75 € | 1,50 € | 1,75",
-          "€ 5 - Vegan with blackberries curd er seeds (30) € 0,75 € | 1,50 € | 1,75"
+          "Tuscan style sil- verbeet and tomatoes (21a) € 1,25 € | 1,40 € | 1,50",
+          "€ pound Sauce & dip (23,30) (23,30) 1,80 € | 2,00 € | 2,15",
+          "€ € Brownie vegan vegan (21a,28) 0,90 € | 1,00 € | 1,10",
+          "€ € Homemade Hazelnut cheese cake (21a,28) 1,25 € | 1,40 € | 1,50",
+          "€ € Vegan Hazelnut with Brownie (21a,26a,26b,28) 1,10 € | 1,20 € | 1,30",
+          "€ € fruit pie with yogurt crumble (30) (26a,30) 0,75 € | 1,50 € | 1,75",
+          "€ € Chocolate pound cake with banana (26a,30) 0,75 € | 1,50 € | 1,75",
+          "€ € 3 - Vegan yogurt with with blueberries and almonds (26a) 0,75 € | 1,50 € | 1,75",
+          "€ € 4 - Blueberry curd yoghurt (7, 21e, 30) 0,75 € | 1,50 € | 1,75",
+          "€ € 1 - Apple-green spelt green yogurt (30) 0,75 € | 1,50 € | 1,75",
+          "€ € 6 - Vegan yogurt with strawberries 0,75 € | 1,50 € | 1,75"
         ]
       }
     }
