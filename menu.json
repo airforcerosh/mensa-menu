@@ -1,108 +1,11 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "mensas": {
     "TU Hardenbergstraße": {
-      "status": "open",
-      "categories": {
-        "Vorspeise": [
-          "noodle Mediterranean salad with potatoes and € olives (7,8,10,32) 1,95 € | 2,15 € | 2,35"
-        ],
-        "Salat": [
-          "salad Large salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
-          "€ salad Small salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
-        ],
-        "Dressing": [
-          "Vinaigrette sauce (28,29) French dressing (29) American dressing (28,29)"
-        ],
-        "Suppe": [
-          "coconut Tomato soup with coconut milk and ginger € (27,31) 0,75 € | 1,50 € | 1,75"
-        ],
-        "Aktion": [
-          "with soy- Pasta with wild mushroom sauce and herb € (30) 0,75 € | 0,85 € | 0,90",
-          "€ grat- Hard cheese grated € (7,21a,28) 2,95 € | 3,25 € | 3,55",
-          "€ Margherita (6,7,8, pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
-        ],
-        "Essen": [
-          "pork Two baked sauce potato pockets with cream cheese filling tomato sauce € (27,30) 2,1 5 € | 4,30 € | 4,95 € falafel mango Steamed coalfish Tomato-Herbs with € lemon-olive sauce (7,8,10,28) 3,25",
-          "€ | 6,50 € | 7,50 € Soup and Baked pollock fil- let in rice breading with € lemon-olive sauce (7,8,10, 2 4 , 2 8 , 30 ) rice 3 ,4 5 € | 6 ,90 € | 7,95",
-          "€ su- Red lentil curry (30) € (27,28) 1,75 € | 3,50 € | 4,05",
-          "€ Creamy cinna- wild €"
-        ],
-        "Beilage": [
-          "beans Green beans and onions € 0,85 € | 1,70 € | 1,95",
-          "€ cabbage Leaf spinach in soy cream (28) € 0,85 € | 1,70 € | 1,95",
-          "€ Red cabbage with ap- ples (7) € 0,85 € | 1,70 € | 1,95",
-          "€ Potatoes € 0,85 € | 1,70 € | 1,95",
-          "€ rice Homemade € potato salad with mayonnaise (7,13,29) & dip 0,95 € | 1,90 € | 2,20",
-          "€ € Wild rice 0,75 € | 1,50 € | 1,75",
-          "€ € Sauce & dip 0,30 € | 0,60 € | 0,70"
-        ],
-        "Dessert": [
-          "Rhubarb ans Alond Quark (26a) € 0,75 € | 1,50 € | 1,75",
-          "€ with Vegan yogurt with blueberries and almonds € (26a,30) 0,75 € | 1,50 € | 1,75",
-          "€ and Chocolate pudding € 0,75 € | 1,50 € | 1,75",
-          "€ fruit jelly Red fruit jelly € (28) sauce 0,75 € | 1,50 € | 1,75",
-          "€ Vanilla sauce € 0,75 € | 1,50 € | 1,75",
-          "€ Fruit salad 1,50 € | 1,65 € | 1,80",
-          "€ € salad €"
-        ],
-        "Back-": [
-          "Wildberry cake (21a)"
-        ],
-        "waren/Kuchen": [
-          "1,25 € | 1,40 € | 1,50"
-        ]
-      }
+      "status": "weekend_no_menu"
     },
     "HU Süd": {
-      "status": "open",
-      "categories": {
-        "Vorspeise": [
-          "salad greek salad with feta cheese (8,10,30) (8,10,30) € 1,95 € | 2,15 € | 2,35",
-          "€ cheese Curd cheese with oil herb and linseed oil (30) 1,95 € | 2,15 € | 2,35"
-        ],
-        "Salat": [
-          "plate Salad plate soy special with marinated soy sesame strips and roasted sesame seeds (27,28,31) € 3,95 € | 4,35 € | 4,75",
-          "€ salad Large salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
-          "€ salad Small salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
-        ],
-        "Dressing": [
-          "3 - French dressing (28,29) 1 - herb dressing (28,29) 2 - American dressing (28)"
-        ],
-        "Aktion": [
-          "Penne with cereal bolognese and basil (21a,21b,21e,27,28) 2,95 € | 3,25 € | 3,55",
-          "€ Margherita pizza with basil (21a,27,30,36) 4,95 € | 5,45 € | 5,95"
-        ],
-        "Essen": [
-          "falafel Four egg pancakes dip with strawberry sauce (21a,27,28,36) € 1,75 € | 3,50 € | 4,05",
-          "€ protein Four egg pancakes with vanilla sauce (21a,27, 28,29) € 1,95 € | 3,90 € | 4,50",
-          "€ Stew Brew Bites in and Tomato-Bell Pepper Sauce (21a,27,28,36) 1,75 € | 3,50 € | 4,05",
-          "€ € Tow falafel bagel with gravy (21c,27) 2,15 € | 4,30 € | 4,95",
-          "€ Cauliflower and Curry Stew with Toma- toes and beans 1,75 € | 3,50 € | 4,05",
-          "€ Four egg pancakes with apple sauce (21a,23, 28,30) 1,75 € | 3,50 € | 4,05"
-        ],
-        "Beilage": [
-          "beans Mashed sweet potatoes € 0,85 € | 1,70 € | 1,95",
-          "€ Wild rice 0,85 € | 1,70 € | 1,95",
-          "€ € Baked celery rice medallion on € carrot-ginger-sauce 0,85 € | 1,70 € | 1,95",
-          "€ & dip € Wheat protein meatball with gravy 0,95 € | 1,90 € | 2,20",
-          "€ Potatoes 0,75 € | 1,50 € | 1,75",
-          "€ Vegetables mix 0,30 € | 0,60 € | 0,70"
-        ],
-        "Dessert": [
-          "Tuscan style sil- verbeet and tomatoes (21a) € 1,25 € | 1,40 € | 1,50",
-          "€ pound Sauce & dip (23,30) (23,30) 1,80 € | 2,00 € | 2,15",
-          "€ € Brownie vegan vegan (21a,28) 0,90 € | 1,00 € | 1,10",
-          "€ € Homemade Hazelnut cheese cake (21a,28) 1,25 € | 1,40 € | 1,50",
-          "€ € Vegan Hazelnut with Brownie (21a,26a,26b,28) 1,10 € | 1,20 € | 1,30",
-          "€ € fruit pie with yogurt crumble (30) (26a,30) 0,75 € | 1,50 € | 1,75",
-          "€ € Chocolate pound cake with banana (26a,30) 0,75 € | 1,50 € | 1,75",
-          "€ € 3 - Vegan yogurt with with blueberries and almonds (26a) 0,75 € | 1,50 € | 1,75",
-          "€ € 4 - Blueberry curd yoghurt (7, 21e, 30) 0,75 € | 1,50 € | 1,75",
-          "€ € 1 - Apple-green spelt green yogurt (30) 0,75 € | 1,50 € | 1,75",
-          "€ € 6 - Vegan yogurt with strawberries 0,75 € | 1,50 € | 1,75"
-        ]
-      }
+      "status": "weekend_no_menu"
     }
   }
 }
