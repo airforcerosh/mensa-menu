@@ -1,11 +1,99 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "mensas": {
     "TU Hardenbergstraße": {
-      "status": "weekend_no_menu"
+      "status": "open",
+      "categories": {
+        "Vorspeise": [
+          "Bulgur with mint (21a) 1,95 € | 2,15 € | 2,35"
+        ],
+        "Salat": [
+          "Small bowl (13,27,29) 0,75 € | 1,50 € | 1,75",
+          "Large bowl (13,27,29) 1,95 € | 3,90 € | 4,50"
+        ],
+        "Dressing": [
+          "American dressing (29) French dressing (28,29) Vinaigrette sauce (28,29)"
+        ],
+        "Suppe": [
+          "Wild mushroom soup with and parsley 0,75 € | 1,50 € | 1,75"
+        ],
+        "Preislegende:": [],
+        "Aktion": [
+          "Pasta sauce with olives 0,75 € | 0,85 € | 0,90",
+          "vegan melt 21a,27) 2,95 € | 3,25 € | 3,55",
+          "Margherita pizza with basil (21a,30,36) 4,95 € | 5,45 € | 5,95"
+        ],
+        "Essen": [
+          "Crunchy fried patty on lemon turmeric sauce (21a,28) 1,95 € | 3,90 € | 4,50",
+          "7 pieces er falafel balls with Dip (,31) 2,15 € | 4,30 € | 4,95",
+          "Pumpkin Spinach Risotto nuts (26c,28,29) 1,75 € | 3,50 € | 4,05",
+          "1/2 soy milk with sugar, cinnamon berries (28) 1,75 € | 3,50 € | 4,05",
+          "soy milk rice gar, cinnamon wild (28) 1,10 € | 2,20 € | 2,55"
+        ],
+        "Beilage": [
+          "Carrots 0,85 € | 1,70 € | 1,95",
+          "Turnip bage 0,85 € | 1,70 € | 1,95",
+          "Potatoes 0,85 € | 1,70 € | 1,95",
+          "Potatoes rosemary 0,95 € | 1,90 € | 2,20",
+          "Rice 0,75 € | 1,50 € | 1,75",
+          "Sauce 0,30 € | 0,60 € | 0,70"
+        ],
+        "Dessert": [
+          "Poppy seed with tangerines 0,75 € | 1,50 € | 1,75",
+          "Curd muesli (30,37) 0,75 € | 1,50 € | 1,75",
+          "Vegan with black berries 21c,21d,26a,26b,30) 0,75 € | 1,50 € | 1,75",
+          "Vanilla 0,75 € | 1,50 € | 1,75",
+          "Chocolate pudding 0,75 € | 1,50 € | 1,75",
+          "Red (28) 0,75 € | 1,50 € | 1,75",
+          "Fruit 1,50 € | 1,65 € | 1,80"
+        ]
+      }
     },
     "HU Süd": {
-      "status": "weekend_no_menu"
+      "status": "open",
+      "categories": {
+        "Vorspeise": [
+          "greek with feta cheese 1,95 € | 2,15 € | 2,35",
+          "Curd with herb and linseed (30) 1,95 € | 2,15 € | 2,35"
+        ],
+        "Salat": [
+          "Salad special with marinated strips and roasted seeds (28,31) 3,95 € | 4,35 € | 4,75",
+          "Large salad (13,21a,27,29) 1,95 € | 3,90 € | 4,50",
+          "Small salad (13,21a,27,29) 0,75 € | 1,50 € | 1,75"
+        ],
+        "Dressing": [
+          "1 - herb dressing (28,29) 3 - French dressing (28,29) 2 - American dressing (28)"
+        ],
+        "Preislegende:": [],
+        "Aktion": [
+          "Penne with sauce and roasted (21a,26a,28) 2,95 € | 3,25 € | 3,55"
+        ],
+        "Essen": [
+          "7 pieces cauliflower falafel balls on carrot-ginger-sauce (21a,27,28,36) 1,75 € | 3,50 € | 4,05",
+          "Crunchy fried patty on lemon turmeric sauce (21a,28) 1,95 € | 3,90 € | 4,50",
+          "Baked celery on carrot-ginger-sauce 28, 31) 2,15 € | 4,30 € | 4,95",
+          "Chili with (21c,27,28,29) 1,75 € | 3,50 € | 4,05",
+          "Semolina pudding with sugar, mon and Blueberries (21a,28) 1,75 € | 3,50 € | 4,05",
+          "1/2 pudding with sugar, mon and Blueberries (21a,28) 1,10 € | 2,20 € | 2,55"
+        ],
+        "Beilage": [
+          "Carrots 0,85 € | 1,70 € | 1,95",
+          "Turnip bage with soy cream 0,85 € | 1,70 € | 1,95",
+          "Potatoes 0,85 € | 1,70 € | 1,95",
+          "Potatoes rosemary 0,95 € | 1,90 € | 2,20",
+          "Rice 0,75 € | 1,50 € | 1,75",
+          "Sauce 0,30 € | 0,60 € | 0,70"
+        ],
+        "Dessert": [
+          "Brownie (21a,28) 0,90 € | 1,00 € | 1,10",
+          "Chocolate pound cake with (21a,28) 1,25 € | 1,40 € | 1,50",
+          "Vegan nut Brownie (21a) 1,25 € | 1,40 € | 1,50",
+          "fruit crumble (21a,26a,26b,28) 1,10 € | 1,20 € | 1,30",
+          "1 - Poppy yogurt with tangerines 21a,21c,21d,26a,26b,30) 0,75 € | 1,50 € | 1,75",
+          "2 - Curd muesli 0,75 € | 1,50 € | 1,75",
+          "3 - Vegan gurt with raspberries 0,75 € | 1,50 € | 1,75"
+        ]
+      }
     }
   }
 }
