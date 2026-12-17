@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mensas": {
     "TU Hardenbergstraße": {
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "noodle Hummus sesame seeds, tomatoes, € cucumber, olive lemon (31) 1,95 € | 2,15 € | 2,35"
+          "with Glass salad with mint (6,8,21a,28) oil and 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
-          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
+          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
+          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
         ],
         "Dressing": [
-          "American dressing (28,29) French dressing (28,29) Vinaigrette sauce (29)"
+          "American dressing (28,29) Vinaigrette sauce (28,29) French dressing (29)"
         ],
         "Suppe": [
-          "ginger Creamed soupe (27,28) € 0,75 € | 1,50 € | 1,75"
+          "celery Cauliflower cream soup (28) € 0,75 € | 1,50 € | 1,75"
         ],
         "Aktion": [
-          "pasta Homemade with broccoli sauce (30) € 26a,28) 2,95 € | 3,25 € | 3,55",
-          "grated Hard cheese € ed (30) 0,75 € | 0,85 € | 0,90",
-          "Pizza with € soft cheese (7,8,10,21a,30,36) 5,95 € | 6,55 € | 7,15"
+          "broccoli Homemade with olive and tomato (21a, sauce (7,8,10,21a,30,32) € 2,95 € | 3,25 € | 3,55",
+          "grat- Hard cheese ed (30) € 0,75 € | 0,85 € | 0,90",
+          "olive and Pizza with and soft cheese € 5,95 € | 6,55 € | 7,15"
         ],
         "Essen": [
-          "turkey Tofu in a sweet eda- spicy sauce and (27,28,31,29) (28,31, 1,95 € | 3,90 € | 4,50",
-          "€ Wheat protein burger ball with herb jus 1,95 € | 3,90 € | 4,50",
-          "Sweet potato € role with cheese Curry- 1,75 € | 3,50 € | 4,05",
-          "Yeast € pling filled with poppy seed sugar with Vanilla sauce (21a,28,36,37) 1,75 € | 3,50 € | 4,05",
-          "(29) € - bean tofu, soy rice (,28) € semoli- sour € Vanilla se- with sour €"
+          "meat- Beefsteak with (14,21a,23,27,28,36) (27,28, 4,25 € | 8,50 € | 9,80",
+          "€ Lentil in a Zucchini Patties sauce and broccoli sauce (28) 1,55 € | 3,10 € | 3,55",
+          ",50 € Lentil casse- with potatoes and etables (23,28,30) (27,29) € 1,75 € | 3,50 € | 4,05",
+          "dum- plum jam, and €"
         ],
         "Beilage": [
-          "Cauliflower € with sesame seeds 0,85 € | 1,70 € | 1,95",
-          "celery in Romanesco € 0,85 € | 1,70 € | 1,95",
-          "Potatoes 0,85 € | 1,70 € | 1,95",
-          "€ Spaetzle 0,95 € | 1,90 € | 2,20",
-          "Rice € flaxseed rice 0,75 € | 1,50 € | 1,75",
-          "€ Sauce & dip 0,30 € | 0,60 € | 0,70",
-          "€ Mustard 0,15 € | 0,20 € | 0,25"
+          "Green 0,85 € | 1,70 € | 1,95",
+          "(31) € Carrots 0,85 € | 1,70 € | 1,95",
+          "€ Potatoes 0,85 € | 1,70 € | 1,95",
+          "€ Baked potatoes (21a) € 0,95 € | 1,90 € | 2,20",
+          "with Yellow € 0,75 € | 1,50 € | 1,75",
+          "& dip Sauce € 0,30 € | 0,60 € | 0,70",
+          "Tomato (29) € ketchup (29) 0,15 € | 0,20 € | 0,25",
+          "Mayonnaise (7,29) 0,15 € | 0,20 € | 0,25"
         ],
         "Dessert": [
-          "yogurt Rhubarb (30) € 0,75 € | 1,50 € | 1,75",
-          "Vegan with cheery (30,31) € 0,75 € | 1,50 € | 1,75",
-          "and cin- Yoghurt with and sesame seed € 0,75 € | 1,50 € | 1,75",
-          "Red 0,75 € | 1,50 € | 1,75",
-          "€ Vanilla fruit jelly (28) 0,75 € | 1,50 € | 1,75",
-          "€ Chocolate sauce pudding € 0,75 € | 1,50 € | 1,75",
-          "salad Fruit € 1,50 € | 1,65 € | 1,80"
+          "Quark Vegan yogurt mandarins and coconut € (26a,30) 0,75 € | 1,50 € | 1,75",
+          "with Curd with seed (30) 0,75 € | 1,50 € | 1,75",
+          "€ Chocolate pudding with (28) 0,75 € | 1,50 € | 1,75",
+          "€ Red 0,75 € | 1,50 € | 1,75",
+          "Vanilla € 0,75 € | 1,50 € | 1,75",
+          "fruit jelly Fruit € 1,50 € | 1,65 € | 1,80",
+          "sauce € salad €"
         ]
       }
     },
@@ -53,122 +53,67 @@
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "with feta greek with feta cheese € 1,95 € | 2,15 € | 2,35",
-          "with Curd oil with herb and linseed (30) € (30) 1,95 € | 2,15 € | 2,35"
+          "salad greek with feta cheese (8,10,30) € 1,95 € | 2,15 € | 2,35",
+          "cheese oil €"
         ],
         "Salat": [
-          "special Salad plate falafel with cauliflower sesame balls and roasted seeds (27,31) € 3,95 € | 4,35 € | 4,75",
-          "salad Large bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
-          "salad Small bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
+          "special Small falafel balls bowl (13,27,29) seeds 1,95 € | 3,90 € | 4,50",
+          "Large € bowl (13,27,29) salad 0,75 € | 1,50 € | 1,75",
+          "€ salad €"
         ],
         "Dressing": [
-          "1 - herb dressing (28,29) 3 - French dressing (28) 2 - American dressing (28, 29)"
+          "dressing 2 - American dressing (28,29) 1 - herb dressing (28) 3 - French dressing (28,29)"
         ],
         "Aktion": [
-          "Tomato Penne with sauce, tomatoes € ed walnuts (21a,26c,27,28,29) 2,95 € | 3,25 € | 3,55"
+          "Penne with abolognese (21a,27,28,29) 2,95 € | 3,25 € | 3,55"
         ],
         "Essen": [
-          "spelt pat- Vegan sauce wurst (29) (28) 2,45 € | 4,90 € | 5,65",
-          "€ Pea chunks Curry- mushrooms in soy (29) 2,65 € | 5,30 € | 6,10",
-          "€ Wheat - bean meatball with herb tofu, soy (21a,27,29) 1,95 € | 3,90 € | 4,50",
-          "€ White bean egg pan- cabbage, potatoes, sauce min (27) 1,75 € | 3,50 € | 4,05",
-          "€ Yeast dumpling with plum jam, poppy sugar and Vanilla (21a,28,36,37) 1,75 € | 3,50 € | 4,05"
+          "meat- Wheat protein ball Herb sauce (21a,27,29) (21a,28,29) € 1,95 € | 3,90 € | 4,50",
+          "stew Two nach and spelt medallions Herb sauce (21a,21e,23,27, € 28,30) 2,85 € | 5,70 € | 6,55",
+          "Pumpkin-chi- aseeds-Medallion sauce (28) 1,95 € | 3,90 € | 4,50",
+          "Herb curd with potatoes (27,28,29) 1,75 € | 3,50 € | 4,05",
+          "Lentil stew potatoes and root bles (30) 1,75 € | 3,50 € | 4,05",
+          "Creamy pudding with cinnamon, gar and with sour sauce (30) 1,75 € | 3,50 € | 4,05",
+          "1/2 rice pudding with mon, sugar and cherry sauce (30) 1,10 € | 2,20 € | 2,55"
         ],
         "Beilage": [
-          "Cauliflower € with sesame seeds 0,85 € | 1,70 € | 1,95",
-          "Colorful € etables 0,85 € | 1,70 € | 1,95",
+          "Green 0,85 € | 1,70 € | 1,95",
+          "(31) € Ratatouille veg- 0,85 € | 1,70 € | 1,95",
           "Potatoes € 0,85 € | 1,70 € | 1,95",
-          "Spaetzle € 0,95 € | 1,90 € | 2,20",
+          "Homemade € mashed potatoes carotts (28) € 0,95 € | 1,90 € | 2,20",
           "& dip Brown rice € 0,75 € | 1,50 € | 1,75",
+          "Yellow 0,75 € | 1,50 € | 1,75",
           "Sauce 0,30 € | 0,60 € | 0,70"
         ],
         "Dessert": [
-          "with crum- Homemade cheese cake (21a,28) € 0,90 € | 1,00 € | 1,10",
-          "pound Brownie (23,30) (21a,28) 1,80 € | 2,00 € | 2,15",
-          "€ 2 - Rhubarb hazelnut (30,31) (21a,28) 0,75 € | 1,50 € | 1,75",
-          "€ 1 - Yoghurt and sesame seed (30) 0,75 € | 1,50 € | 1,75",
-          "€ 3 - Vegan vegan with mandarins and € 0,75 € | 1,50 € | 1,75",
-          "with 4 - Apple and yoghurt (7,30) € 0,75 € | 1,50 € | 1,75",
-          "yogurt 5 - Strawberry curd (30) € 0,75 € | 1,50 € | 1,75",
-          "curd € with € and cin- € yogurt €"
+          "vegan Brownie (21a,28) € 0,90 € | 1,00 € | 1,10",
+          "3 - Vegan yogurt peach and walnuts € 0,75 € | 1,50 € | 1,75",
+          "curd 1 - Wildberry (7,30) € gurt (26c) 0,75 € | 1,50 € | 1,75",
+          "with honey 4 - Vegan € with mandarins and (30) yogurt 0,75 € | 1,50 € | 1,75",
+          "coconut 2 - Curd € Plum with hazelnuts 0,75 € | 1,50 € | 1,75",
+          "Quark € and cin- €"
         ],
-        "2": [
-          "contains gluten from grain"
-        ],
-        "3": [
-          "21a wheat 21b rye 21c barley 21d oat 21e spelt 21f kamut"
-        ],
-        "4": [
-          "crustaceans"
-        ],
-        "5": [
-          "contains eggs"
-        ],
-        "6": [
-          "fish"
-        ],
-        "7": [
-          "peanuts"
-        ],
-        "8": [
-          "shell fruits"
-        ],
-        "9": [
-          "26a almonds 26b hazelnut 26c walnut"
-        ],
-        "10": [
-          "26d cashew nut 26e pecans 26f Brazil"
-        ],
-        "12": [
-          "26g pistachio 26h macadamia"
-        ],
-        "13": [
-          "contains celery"
-        ],
-        "14": [
-          "contains soy protein"
-        ],
-        "16": [
-          "mustard"
-        ],
-        "17": [
-          "milk and dairy products, including lactose"
-        ],
-        "19": [
-          "sesame seed"
-        ],
-        "20": [
-          "sulphur oxide & sulfide at concentration of > 10mg/kg or 10mg/l lupine molluscs nitrite curing salt contains yeast blue poppy seeds"
-        ],
-        "Red": [
-          "half as much Fairtrade: with fair"
-        ],
-        "combined": [
-          "dishes trade ingredients"
-        ],
+        "10": [],
         "traffic": [
-          "Vegetarian: Dishes fish and meat ingredients. below the Vegan: Dishes are"
+          "are prepared without prepared exclusively"
         ],
         "Yellow": [
-          "from plant-based"
+          "ingredients."
         ],
         "–": [
-          "are higher dishes consi- Goods are delivered warmed up before this dish the dishes for all the this dish is for all the"
-        ],
-        "Green": [
-          "this dish is"
+          "cooled and must be consumption!"
         ],
         "Information": [
-          "on information we have received from our suppliers."
+          "Allergens are mentioned"
         ],
         "if": [
-          "Despite the careful preparation of our dishes,"
+          "traces of other substances"
         ],
         "be": [
-          "the kitchen or are already present as traces in the"
+          "food delivered."
         ],
         "13.12.2014:": [
-          "labels food and ingredients with allergic and intolerance-inducing"
+          "effect."
         ]
       }
     }
