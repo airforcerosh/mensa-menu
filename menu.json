@@ -1,96 +1,11 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "mensas": {
     "TU Hardenbergstraße": {
-      "status": "open",
-      "categories": {
-        "Vorspeise": [
-          "noodle €"
-        ],
-        "Salat": [
-          "salad Large salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
-          "€ salad Small salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
-        ],
-        "Dressing": [
-          "American dressing (28,29) French dressing (29) Vinaigrette sauce (28,29)"
-        ],
-        "Suppe": [
-          "Carrots soup with orange and ginger (28) € 0,75 € | 1,50 € | 1,75"
-        ],
-        "Aktion": [
-          "pasta Hard cheese grat- ed (30) 0,75 € | 0,85 € | 0,90",
-          "€ € grated € tomatos (7,21a,30,36) €"
-        ],
-        "Essen": [
-          "herb jus Minced roll of wheat protein stuffed with € tomato with tomato sauce, sun-dried tomatoes, olives and and basil with (6, 7, 8, 10, 21a, 27, 32, 36, 29) 2,15 € | 4,30 € | 4,95",
-          "€ € Baked pollock fillet stew in rice breading with root veg- remoulade sauce (6, 7, 8, 10, 21a, 27, 32, 36) € 2,45 € | 4,90 € | 5,65",
-          "€ Baked haddock fillet with remoulade sauce (7, 13, 21a, 23, 24, 36, 29) 2,45 € | 4,90 € | 5,65",
-          "€ Breaded cutlet from wheat protein with tomato sauce, sun-dried tomatoes, olives and basil (7, 13, 21a, 24,36,29) 2,4 5 € | 4,90 € | 5,65 € Baked coalfish fillet with a crust with remoulade sauce (7,13,29) 2,45",
-          "€ | 4,90 € | 5,65 € Pasta arrabbiata (21a) 1,75",
-          "€ | 3,50 € | 4,05 € Four egg pancakes with apple sauce (21a,23,30) 1,75",
-          "€ | 3,50 € | 4,05 €"
-        ],
-        "Beilage": [
-          "beans Vegetables mix € 0,85 € | 1,70 € | 1,95",
-          "€ € Mashed sweet potatoes 0,95 € | 1,90 € | 2,20",
-          "€ € Rice 0,75 € | 1,50 € | 1,75",
-          "€ € Sauce & dip 0,30 € | 0,60 € | 0,70",
-          "€ rice (29) € & dip € € €"
-        ],
-        "Dessert": [
-          "with Pineapple curd € 0,75 € | 1,50 € | 1,75",
-          "€ wild berry Vegan yoghurt with wild berries (30) € 0,75 € | 1,50 € | 1,75",
-          "€ Vanilla sauce 0,75 € | 1,50 € | 1,75",
-          "€ € Red fruit jelly sauce 0,75 € | 1,50 € | 1,75",
-          "€ € Chocolate fruit jelly pudding (28) € 0,75 € | 1,50 € | 1,75",
-          "€ salad €"
-        ]
-      }
+      "status": "weekend_no_menu"
     },
     "HU Süd": {
-      "status": "open",
-      "categories": {
-        "Vorspeise": [
-          "salad greek salad with feta cheese (8,10,30) (8,10,30) € 1,95 € | 2,15 € | 2,35"
-        ],
-        "Salat": [
-          "salad Large salad bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
-          "€ salad Small salad bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
-        ],
-        "Dressing": [
-          "2 - American dressing (28,29) 3 - French dressing (28,29)"
-        ],
-        "Aktion": [
-          "soy- Penne with cheese sauce and leek € (21a,30) 2,95 € | 3,25 € | 3,55"
-        ],
-        "Essen": [
-          "baked veg- Two polenta and spi- Herb nach pockets on turmeric sauce (21a,21e,27,28) € 2,15 € | 4,30 € | 4,95",
-          "€ Two baked veg- etable medallions on Herb turmeric sauce (21a,23,27, 28,30,36) 2,15 € | 4,30 € | 4,95",
-          "€ € Zucchini stew with spinach beans and lentils Herb (27,28,29) 1,75 € | 3,50 € | 4,05",
-          "€ ,95 € Four egg pan- cakes with apple sauce with vegeta- (21a,23,30) 1,75 € | 3,50 € | 4,05"
-        ],
-        "Beilage": [
-          "beans Carrots and € peas 0,85 € | 1,70 € | 1,95",
-          "€ € Leaf spinach 0,85 € | 1,70 € | 1,95",
-          "€ € Potatoes 0,85 € | 1,70 € | 1,95",
-          "€ with Baked potatoes 0,95 € | 1,90 € | 2,20",
-          "€ € Yellow rice 0,75 € | 1,50 € | 1,75",
-          "€ € Rice (29) rice 0,75 € | 1,50 € | 1,75",
-          "€ (29) Sauce & dip € 0,30 € | 0,60 € | 0,70",
-          "€ & dip €"
-        ],
-        "Dessert": [
-          "vegan fruit pie with crumble (21a) € 1,25 € | 1,40 € | 1,50",
-          "€ yogurt Brownie vegan coconut (21a,28) 0,90 € | 1,00 € | 1,10",
-          "€ € 1 - Curd with Plum with yogurt hazelnuts (26c) 0,75 € | 1,50 € | 1,75",
-          "€ (26b, 30) 3 - Vegan yoghurt with € wild berries (26b,30) yogurt 0,75 € | 1,50 € | 1 ,75 € € 4 - Vegan yogurt with with peach and walnuts 0,75",
-          "€ | 1,50 € | 1,75 € (30) € 2 - Raspberry co- conut curd (30) 0,75",
-          "€ | 1,50 € | 1,75 € 5- Cherry jelly 0,75",
-          "€ | 1,50 € | 1,75 € 7- Berry jelly 0,75",
-          "€ | 1,50 € | 1,75 € 6 - vanilla sauce (28) 0,75",
-          "€ | 1,50 € | 1,75 €"
-        ]
-      }
+      "status": "weekend_no_menu"
     }
   }
 }
