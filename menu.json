@@ -1,109 +1,133 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "mensas": {
     "TU Hardenbergstraße": {
       "status": "open",
       "categories": {
         "Vorspeise": [
-          "salad Asian salad (6,21a,28) € 1,95 € | 2,15 € | 2,35"
+          "noodle Hummus sesame seeds, tomatoes, € cucumber, olive lemon (31) 1,95 € | 2,15 € | 2,35"
         ],
         "Salat": [
-          "salad Small bowl (13,27,29) € 1,95 € | 3,90 € | 4,50",
-          "salad Large bowl (13,27,29) € 0,75 € | 1,50 € | 1,75"
+          "salad Small bowl (13,27,29) € 0,75 € | 1,50 € | 1,75",
+          "salad Large bowl (13,27,29) € 1,95 € | 3,90 € | 4,50"
         ],
         "Dressing": [
-          "Vinaigrette sauce (28,29) French dressing (29) American dressing (28,29)"
+          "American dressing (28,29) Vinaigrette sauce (28,29) French dressing (29)"
         ],
         "Suppe": [
-          "Carrot and soup (7,28) (29) € 0,75 € | 1,50 € | 1,75"
+          "ginger Creamed soupe (27,28) € 0,75 € | 1,50 € | 1,75"
         ],
         "Aktion": [
-          "tomato Homemade with broccoli sauce (7,8,10, 0,75 € | 0,85 € | 0,90",
-          "€ Hard cheese melt (8) (21a,26a,28) 2,95 € | 3,25 € | 3,55",
-          "€ Tarte flambée with bacon (2,6,7,21a,30,36) 4,95 € | 5,45 € | 5,95"
+          "pasta Pasta with and almond sauce (30) € 26a,28) 2,95 € | 3,25 € | 3,55",
+          "grated Hard cheese € ed (30) 0,75 € | 0,85 € | 0,90",
+          "Pizza with € soft cheese (7,8,10,21a,30,36) 5,95 € | 6,55 € | 7,15"
         ],
         "Essen": [
-          "cauli- Strips of with with bamboo shoots, mame, and cilantro € 29) 3,65 € | 7,30 € | 8,40",
-          "style Beef and pork with herb jus (2,14,21a,23, ,95 € 27,28,30,36,29) 3,45 € | 6,90 € | 7,95",
-          "and car- Vegan turmer- wurst (29) 2,65 € | 5,30 € | 6,10",
-          "65 € Pumpkin- and chiaseeds-Medallion with wal- curry tomato ketchup 1,95 € | 3,90 € | 4,50",
-          "€ Feijoada with su- stew with smoked berries mince and yellow 1,75 € | 3,50 € | 4,05",
-          "€ Vanilla rice na pudding with wild cherry sauce (21a,30) 1,10 € | 2,20 € | 2,55",
-          "€ 1/2 molina pudding cherry sauce (21a,30) 1,75 € | 3,50 € | 4,05"
+          "turkey Wheat protein eda- ball with herb jus 31,29) (28,31, 1,9 5 € | 3,90 € | 4,50 € 2 slices Tofu burger sweet and spicy soy sauce (21a,27,29) 1,95",
+          "€ | 3,90 € | 4 € Sweet potato Curry- role with cheese 1,75 € | 3,50",
+          "€ | 4,05 € Yeast pling filled with with poppy seed sugar Vanilla sauce (29) (21a,28,36,37) € 1,75 € | 3,50",
+          "€ | 4,05 - bean tofu, soy rice (,28) € semoli- sour € Vanilla se- with sour €"
         ],
         "Beilage": [
-          "mix Broccoli € 0,85 € | 1,70 € | 1,95",
-          "cab- Creamed soy cream (27,28) € 0,85 € | 1,70 € | 1,95",
-          "Parsley € potatoes 0,85 € | 1,70 € | 1,95",
-          "with Mashed € potatoes (28) 0,95 € | 1,90 € | 2,20",
-          "€ Brown 0,75 € | 1,50 € | 1,75",
-          "& dip € Sauce 0,30 € | 0,60 € | 0,70"
+          "Cauliflower € with sesame seeds 0,85 € | 1,70 € | 1,95",
+          "celery in Romanesco € 0,85 € | 1,70 € | 1,95",
+          "Potatoes 0,85 € | 1,70 € | 1,95",
+          "€ Spaetzle 0,95 € | 1,90 € | 2,20",
+          "Rice € flaxseed rice 0,75 € | 1,50 € | 1,75",
+          "€ Sauce & dip 0,30 € | 0,60 € | 0,70",
+          "€ Mustard 0,15 € | 0,20 € | 0,25"
         ],
         "Dessert": [
-          "yogurt Vegan with cheery (7,21a, (7,30) 0,75 € | 1,50 € | 1,75",
-          "€ Strawberry muesli curd (30) € 0,75 € | 1,50 € | 1,75",
-          "seed yo- Apple namon yoghurt (30,37) 0,75 € | 1,50 € | 1,75",
-          "€ Chocolate sauce pudding € 0,75 € | 1,50 € | 1,75",
-          "fruit jelly Red 0,75 € | 1,50 € | 1,75",
-          "€ Vanilla (28) 0,75 € | 1,50 € | 1,75",
-          "€ Fruit salad 1,50 € | 1,65 € | 1,80"
+          "yogurt Rhubarb (30,31) € 0,75 € | 1,50 € | 1,75",
+          "Yoghurt honey and sesame € 0,75 € | 1,50 € | 1,75",
+          "and cin- Vegan yogurt € cheery 0,75 € | 1,50 € | 1,75",
+          "Chocolate € pudding (28) 0,75 € | 1,50 € | 1,75",
+          "fruit jelly € Red 0,75 € | 1,50 € | 1,75",
+          "sauce Vanilla € 0,75 € | 1,50 € | 1,75",
+          "salad Fruit € 1,50 € | 1,65 € | 1,80"
         ]
       }
     },
     "HU Süd": {
       "status": "open",
       "categories": {
-        "Dessert": [
-          "Hazel- €"
-        ],
-        "Additives": [
-          "Allergens"
-        ],
         "2": [
-          "from pork 21"
+          "contains gluten from grain"
         ],
-        "4": [],
-        "5": [],
-        "6": [],
-        "7": [],
-        "8": [],
-        "13": [],
-        "14": [],
-        "16": [],
-        "17": [],
-        "19": [],
+        "3": [
+          "21a wheat 21b rye 21c barley 21d oat 21e spelt 21f kamut"
+        ],
+        "4": [
+          "crustaceans"
+        ],
+        "5": [
+          "contains eggs"
+        ],
+        "6": [
+          "fish"
+        ],
+        "7": [
+          "peanuts"
+        ],
+        "8": [
+          "shell fruits"
+        ],
+        "9": [
+          "26a almonds 26b hazelnut 26c walnut"
+        ],
+        "10": [
+          "26d cashew nut 26e pecans 26f Brazil"
+        ],
+        "12": [
+          "26g pistachio 26h macadamia"
+        ],
+        "13": [
+          "contains celery"
+        ],
+        "14": [
+          "contains soy protein"
+        ],
+        "16": [
+          "mustard"
+        ],
+        "17": [
+          "milk and dairy products, including lactose"
+        ],
+        "19": [
+          "sesame seed"
+        ],
         "20": [
-          "32 33 34 35 36 37"
+          "sulphur oxide & sulfide at concentration of > 10mg/kg or 10mg/l lupine molluscs nitrite curing salt contains yeast blue poppy seeds"
         ],
         "Red": [
-          "This dish produces less than"
+          "half as much Fairtrade: with fair"
         ],
         "combined": [
-          "CO2 as the average of all the"
+          "dishes trade ingredients"
         ],
         "traffic": [
-          "considered. The CO2 value of this dish is average for all the dishes considered."
+          "Vegetarian: Dishes fish and meat ingredients. below the Vegan: Dishes are"
+        ],
+        "Yellow": [
+          "from plant-based"
         ],
         "–": [
-          "The CO2 emissions of this dish than the average for all the dered. The water consumption for is below the average for all considered. twice as high as the average dishes considered. The water consumption for more than twice the average dishes considered."
+          "are higher dishes consi- Goods are delivered warmed up before this dish the dishes for all the this dish is for all the"
         ],
         "Green": [
-          "The water consumption for"
+          "this dish is"
         ],
         "Information": [
-          "and to the best of our knowledge and is based"
+          "on information we have received from our suppliers."
         ],
         "if": [
-          "are contained as an ingredient in the end product."
+          "Despite the careful preparation of our dishes,"
         ],
         "be": [
-          "which are used in the production process in"
-        ],
-        "We": [
-          "food."
+          "the kitchen or are already present as traces in the"
         ],
         "13.12.2014:": [
-          "1169/2011 (LMIV), the studierendenWERK BERLIN"
+          "labels food and ingredients with allergic and intolerance-inducing"
         ]
       }
     }
